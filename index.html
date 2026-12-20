@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Allegro - Artfully Composed</title>
+<meta name="description" content="Artfully composed. A residential tower in Dubai.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" href="Tab%20Icon.png">
+<link rel="apple-touch-icon" href="Tab%20Icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Allegro - Artfully Composed">
+<meta property="og:description" content="Artfully composed. A residential tower in Dubai.">
+<meta property="og:image" content="https://mamzain.github.io/Allegro-Tower-Mobile/Share%20Preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Montserrat:wght@300;400;500;600&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="Style.css">
+<script defer src="Scripts/Content.js"></script>
+<script defer src="Scripts/Loader.js"></script>
+<script defer src="Scripts/Media.js"></script>
+<script defer src="Scripts/Opening.js"></script>
+<script defer src="Scripts/Street%20Views.js"></script>
+<script defer src="Scripts/Floors.js"></script>
+<script defer src="Scripts/Plans.js"></script>
+<script defer src="Scripts/Interiors.js"></script>
+<script defer src="Scripts/Page.js"></script>
+</head>
+<body class="loading">
+<main id="app">
+
+  <section id="aerial" class="layer"><div id="aerialBox"><canvas id="aerialCanvas" role="img" aria-label="Timelapse from dusk to day over the city"></canvas></div><div class="dim"></div></section>
+
+  <section id="bird" class="layer">
+    <div id="birdBox"><canvas id="birdCanvas"></canvas></div>
+    <div class="dim" id="birdDim"></div>
+    <div id="frontBox"><img id="frontPicture" alt=""></div>
+  </section>
+
+  <canvas id="outline" role="img" aria-label="Outline of the building"></canvas>
+
+  <section id="views" aria-label="Street views">
+    <div id="viewsBack" class="layer"></div>
+    <div id="dots"></div>
+  </section>
+
+  <section id="sunset" class="layer" aria-hidden="true"><div id="sunsetBox"><img id="sunsetPicture" alt=""></div></section>
+
+  <canvas id="tower" aria-hidden="true"></canvas>
+  <svg id="floors" aria-hidden="true"></svg>
+
+  <div class="cap low" id="capOutline"><small>The tower</small><h2>Artfully composed</h2><p>A tower drawn line by line, then lit floor by floor.</p></div>
+  <div class="cap" id="capSunrise"><small>The setting</small><h2>First light</h2><p>Morning rises quietly over the city.</p></div>
+  <div class="cap" id="capAerial"><small>The tower</small><h2>A singular presence</h2><p>One tower, quietly composed amid the rhythm of the city.</p></div>
+  <div class="cap" id="capFront"><small>The entrance</small><h2>Made to be arrived at</h2><p>Every step home feels considered.</p></div>
+  <div class="cap" id="capSunset"><h2>As the light settles</h2><p>The sun lowers, the facade turns to gold, and the evening begins.</p></div>
+  <div class="cap middle" id="capFloors"><small>The residences</small><h2>Choose your residence</h2><em id="floorHint">Tap a floor to open its plans</em></div>
+
+  <img id="mark" src="Images/Logo%20Small.webp" alt="Allegro">
+
+  <section id="plans">
+    <canvas id="planCanvas"></canvas>
+    <div id="planPage">
+      <div id="planDim"></div>
+      <div id="plan3d"><img id="plan3dPicture" alt="The floor in 3D"><svg id="planShapes" viewBox="0 0 2048 1536" aria-hidden="true"></svg></div>
+      <div id="flats"></div>
+      <button id="stepInside" type="button"><span></span><b>Step inside</b></button>
+    </div>
+    <button id="backToFloors" class="pill" type="button"><b>&#8249;</b> Back to floors</button>
+  </section>
+
+  <section id="interiors" aria-label="Interiors">
+    <div id="slides"></div>
+    <div id="chapters"></div>
+    <div id="ending" aria-label="Welcome to Allegro"><div class="shade"></div><div class="words"></div></div>
+    <div id="counter"></div>
+    <div id="ticks"></div>
+    <button id="backToPlans" class="pill" type="button"><b>&#8249;</b> Back to plans</button>
+  </section>
+
+  <div id="loading"><div class="bar"><b id="loadingBar"></b></div><div class="percent"><span id="loadingPercent">0</span>%</div></div>
+  <img id="logo" src="Images/Logo%20Loading.webp" alt="Allegro - Artfully composed">
+
+  <div id="swipe" aria-hidden="true"><i></i><span>Swipe up</span></div>
+  <div id="late" role="status"><div class="bar"><b></b></div><span></span></div>
+
+  <section id="zoom" aria-hidden="true">
+    <div id="zoomTitle"></div>
+    <button id="zoomClose" type="button"><b>&#8249;</b> Close</button>
+    <img id="zoomPicture" alt="The apartment plan">
+    <div id="zoomHint">Pinch to zoom &middot; double-tap</div>
+  </section>
+
+  <div id="upright"><p>Turn your phone upright</p></div>
+</main>
+</body>
+</html>
